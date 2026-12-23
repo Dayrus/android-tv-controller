@@ -1,0 +1,1276 @@
+{
+  "apiVersion": 1,
+  "id": "android-tv-controller",
+  "name": "Android TV Controller",
+  "version": "1.0.0",
+  "intervalSeconds": 15,
+  "androidTv": true,
+  "settings": [
+    {
+      "key": "player1-ip",
+      "label": "Appareil 1 - Adresse IPv4 locale",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "player2-ip",
+      "label": "Appareil 2 - Adresse IPv4 locale",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "player3-ip",
+      "label": "Appareil 3 - Adresse IPv4 locale",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "player4-ip",
+      "label": "Appareil 4 - Adresse IPv4 locale",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "devices": [
+    {
+      "key": "player1",
+      "name": "Android TV 1",
+      "configKey": "player1-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Connecté",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "pairing-status",
+          "label": "Statut de connexion",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power-known",
+          "label": "État alimentation disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application active (identifiant)",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "app-name",
+          "label": "Application active",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "volume-available",
+          "label": "Volume disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "volume-max",
+          "label": "Volume maximal",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair-start",
+          "label": "Démarrer l’appairage",
+          "inputType": null
+        },
+        {
+          "code": "pair-confirm",
+          "label": "Confirmer le code PIN",
+          "inputType": "text"
+        },
+        {
+          "code": "power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "power-on",
+          "label": "Allumer",
+          "inputType": null
+        },
+        {
+          "code": "power-off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume −",
+          "inputType": null
+        },
+        {
+          "code": "mute",
+          "label": "Muet",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne +",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne −",
+          "inputType": null
+        },
+        {
+          "code": "last-channel",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "channel",
+          "label": "Numéro de chaîne",
+          "inputType": "integer"
+        },
+        {
+          "code": "guide",
+          "label": "Guide TV",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "play-pause",
+          "label": "Lecture / pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Stop",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "fast-forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "next",
+          "label": "Suivant",
+          "inputType": null
+        },
+        {
+          "code": "previous",
+          "label": "Précédent",
+          "inputType": null
+        },
+        {
+          "code": "red",
+          "label": "Rouge",
+          "inputType": null
+        },
+        {
+          "code": "green",
+          "label": "Vert",
+          "inputType": null
+        },
+        {
+          "code": "yellow",
+          "label": "Jaune",
+          "inputType": null
+        },
+        {
+          "code": "blue",
+          "label": "Bleu",
+          "inputType": null
+        },
+        {
+          "code": "digit-0",
+          "label": "Touche 0",
+          "inputType": null
+        },
+        {
+          "code": "digit-1",
+          "label": "Touche 1",
+          "inputType": null
+        },
+        {
+          "code": "digit-2",
+          "label": "Touche 2",
+          "inputType": null
+        },
+        {
+          "code": "digit-3",
+          "label": "Touche 3",
+          "inputType": null
+        },
+        {
+          "code": "digit-4",
+          "label": "Touche 4",
+          "inputType": null
+        },
+        {
+          "code": "digit-5",
+          "label": "Touche 5",
+          "inputType": null
+        },
+        {
+          "code": "digit-6",
+          "label": "Touche 6",
+          "inputType": null
+        },
+        {
+          "code": "digit-7",
+          "label": "Touche 7",
+          "inputType": null
+        },
+        {
+          "code": "digit-8",
+          "label": "Touche 8",
+          "inputType": null
+        },
+        {
+          "code": "digit-9",
+          "label": "Touche 9",
+          "inputType": null
+        },
+        {
+          "code": "send-key",
+          "label": "Touche Android personnalisée",
+          "inputType": "text"
+        },
+        {
+          "code": "send-text",
+          "label": "Envoyer du texte",
+          "inputType": "text"
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application ou un lien",
+          "inputType": "text"
+        }
+      ]
+    },
+    {
+      "key": "player2",
+      "name": "Android TV 2",
+      "configKey": "player2-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Connecté",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "pairing-status",
+          "label": "Statut de connexion",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power-known",
+          "label": "État alimentation disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application active (identifiant)",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "app-name",
+          "label": "Application active",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "volume-available",
+          "label": "Volume disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "volume-max",
+          "label": "Volume maximal",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair-start",
+          "label": "Démarrer l’appairage",
+          "inputType": null
+        },
+        {
+          "code": "pair-confirm",
+          "label": "Confirmer le code PIN",
+          "inputType": "text"
+        },
+        {
+          "code": "power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "power-on",
+          "label": "Allumer",
+          "inputType": null
+        },
+        {
+          "code": "power-off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume −",
+          "inputType": null
+        },
+        {
+          "code": "mute",
+          "label": "Muet",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne +",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne −",
+          "inputType": null
+        },
+        {
+          "code": "last-channel",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "channel",
+          "label": "Numéro de chaîne",
+          "inputType": "integer"
+        },
+        {
+          "code": "guide",
+          "label": "Guide TV",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "play-pause",
+          "label": "Lecture / pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Stop",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "fast-forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "next",
+          "label": "Suivant",
+          "inputType": null
+        },
+        {
+          "code": "previous",
+          "label": "Précédent",
+          "inputType": null
+        },
+        {
+          "code": "red",
+          "label": "Rouge",
+          "inputType": null
+        },
+        {
+          "code": "green",
+          "label": "Vert",
+          "inputType": null
+        },
+        {
+          "code": "yellow",
+          "label": "Jaune",
+          "inputType": null
+        },
+        {
+          "code": "blue",
+          "label": "Bleu",
+          "inputType": null
+        },
+        {
+          "code": "digit-0",
+          "label": "Touche 0",
+          "inputType": null
+        },
+        {
+          "code": "digit-1",
+          "label": "Touche 1",
+          "inputType": null
+        },
+        {
+          "code": "digit-2",
+          "label": "Touche 2",
+          "inputType": null
+        },
+        {
+          "code": "digit-3",
+          "label": "Touche 3",
+          "inputType": null
+        },
+        {
+          "code": "digit-4",
+          "label": "Touche 4",
+          "inputType": null
+        },
+        {
+          "code": "digit-5",
+          "label": "Touche 5",
+          "inputType": null
+        },
+        {
+          "code": "digit-6",
+          "label": "Touche 6",
+          "inputType": null
+        },
+        {
+          "code": "digit-7",
+          "label": "Touche 7",
+          "inputType": null
+        },
+        {
+          "code": "digit-8",
+          "label": "Touche 8",
+          "inputType": null
+        },
+        {
+          "code": "digit-9",
+          "label": "Touche 9",
+          "inputType": null
+        },
+        {
+          "code": "send-key",
+          "label": "Touche Android personnalisée",
+          "inputType": "text"
+        },
+        {
+          "code": "send-text",
+          "label": "Envoyer du texte",
+          "inputType": "text"
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application ou un lien",
+          "inputType": "text"
+        }
+      ]
+    },
+    {
+      "key": "player3",
+      "name": "Android TV 3",
+      "configKey": "player3-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Connecté",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "pairing-status",
+          "label": "Statut de connexion",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power-known",
+          "label": "État alimentation disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application active (identifiant)",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "app-name",
+          "label": "Application active",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "volume-available",
+          "label": "Volume disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "volume-max",
+          "label": "Volume maximal",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair-start",
+          "label": "Démarrer l’appairage",
+          "inputType": null
+        },
+        {
+          "code": "pair-confirm",
+          "label": "Confirmer le code PIN",
+          "inputType": "text"
+        },
+        {
+          "code": "power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "power-on",
+          "label": "Allumer",
+          "inputType": null
+        },
+        {
+          "code": "power-off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume −",
+          "inputType": null
+        },
+        {
+          "code": "mute",
+          "label": "Muet",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne +",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne −",
+          "inputType": null
+        },
+        {
+          "code": "last-channel",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "channel",
+          "label": "Numéro de chaîne",
+          "inputType": "integer"
+        },
+        {
+          "code": "guide",
+          "label": "Guide TV",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "play-pause",
+          "label": "Lecture / pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Stop",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "fast-forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "next",
+          "label": "Suivant",
+          "inputType": null
+        },
+        {
+          "code": "previous",
+          "label": "Précédent",
+          "inputType": null
+        },
+        {
+          "code": "red",
+          "label": "Rouge",
+          "inputType": null
+        },
+        {
+          "code": "green",
+          "label": "Vert",
+          "inputType": null
+        },
+        {
+          "code": "yellow",
+          "label": "Jaune",
+          "inputType": null
+        },
+        {
+          "code": "blue",
+          "label": "Bleu",
+          "inputType": null
+        },
+        {
+          "code": "digit-0",
+          "label": "Touche 0",
+          "inputType": null
+        },
+        {
+          "code": "digit-1",
+          "label": "Touche 1",
+          "inputType": null
+        },
+        {
+          "code": "digit-2",
+          "label": "Touche 2",
+          "inputType": null
+        },
+        {
+          "code": "digit-3",
+          "label": "Touche 3",
+          "inputType": null
+        },
+        {
+          "code": "digit-4",
+          "label": "Touche 4",
+          "inputType": null
+        },
+        {
+          "code": "digit-5",
+          "label": "Touche 5",
+          "inputType": null
+        },
+        {
+          "code": "digit-6",
+          "label": "Touche 6",
+          "inputType": null
+        },
+        {
+          "code": "digit-7",
+          "label": "Touche 7",
+          "inputType": null
+        },
+        {
+          "code": "digit-8",
+          "label": "Touche 8",
+          "inputType": null
+        },
+        {
+          "code": "digit-9",
+          "label": "Touche 9",
+          "inputType": null
+        },
+        {
+          "code": "send-key",
+          "label": "Touche Android personnalisée",
+          "inputType": "text"
+        },
+        {
+          "code": "send-text",
+          "label": "Envoyer du texte",
+          "inputType": "text"
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application ou un lien",
+          "inputType": "text"
+        }
+      ]
+    },
+    {
+      "key": "player4",
+      "name": "Android TV 4",
+      "configKey": "player4-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Connecté",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "pairing-status",
+          "label": "Statut de connexion",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power-known",
+          "label": "État alimentation disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application active (identifiant)",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "app-name",
+          "label": "Application active",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "volume-available",
+          "label": "Volume disponible",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "volume-max",
+          "label": "Volume maximal",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair-start",
+          "label": "Démarrer l’appairage",
+          "inputType": null
+        },
+        {
+          "code": "pair-confirm",
+          "label": "Confirmer le code PIN",
+          "inputType": "text"
+        },
+        {
+          "code": "power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "power-on",
+          "label": "Allumer",
+          "inputType": null
+        },
+        {
+          "code": "power-off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume −",
+          "inputType": null
+        },
+        {
+          "code": "mute",
+          "label": "Muet",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne +",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne −",
+          "inputType": null
+        },
+        {
+          "code": "last-channel",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "channel",
+          "label": "Numéro de chaîne",
+          "inputType": "integer"
+        },
+        {
+          "code": "guide",
+          "label": "Guide TV",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "play-pause",
+          "label": "Lecture / pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Stop",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "fast-forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "next",
+          "label": "Suivant",
+          "inputType": null
+        },
+        {
+          "code": "previous",
+          "label": "Précédent",
+          "inputType": null
+        },
+        {
+          "code": "red",
+          "label": "Rouge",
+          "inputType": null
+        },
+        {
+          "code": "green",
+          "label": "Vert",
+          "inputType": null
+        },
+        {
+          "code": "yellow",
+          "label": "Jaune",
+          "inputType": null
+        },
+        {
+          "code": "blue",
+          "label": "Bleu",
+          "inputType": null
+        },
+        {
+          "code": "digit-0",
+          "label": "Touche 0",
+          "inputType": null
+        },
+        {
+          "code": "digit-1",
+          "label": "Touche 1",
+          "inputType": null
+        },
+        {
+          "code": "digit-2",
+          "label": "Touche 2",
+          "inputType": null
+        },
+        {
+          "code": "digit-3",
+          "label": "Touche 3",
+          "inputType": null
+        },
+        {
+          "code": "digit-4",
+          "label": "Touche 4",
+          "inputType": null
+        },
+        {
+          "code": "digit-5",
+          "label": "Touche 5",
+          "inputType": null
+        },
+        {
+          "code": "digit-6",
+          "label": "Touche 6",
+          "inputType": null
+        },
+        {
+          "code": "digit-7",
+          "label": "Touche 7",
+          "inputType": null
+        },
+        {
+          "code": "digit-8",
+          "label": "Touche 8",
+          "inputType": null
+        },
+        {
+          "code": "digit-9",
+          "label": "Touche 9",
+          "inputType": null
+        },
+        {
+          "code": "send-key",
+          "label": "Touche Android personnalisée",
+          "inputType": "text"
+        },
+        {
+          "code": "send-text",
+          "label": "Envoyer du texte",
+          "inputType": "text"
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application ou un lien",
+          "inputType": "text"
+        }
+      ]
+    }
+  ]
+}
